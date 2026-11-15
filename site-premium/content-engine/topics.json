@@ -315,7 +315,8 @@
             "impot-societes-is-congo-2026.html",
             "calendrier-fiscal-congo-2027.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-11-15"
         },
         {
           "slug": "retenue-source-congo",
