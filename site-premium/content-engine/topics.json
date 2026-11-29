@@ -375,7 +375,8 @@
           "internalLinks": [
             "impot-traitements-salaires-its-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-11-29"
         },
         {
           "slug": "cotisations-sociales-cnss-congo",

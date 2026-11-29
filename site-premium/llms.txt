@@ -22,6 +22,7 @@
 - [Pourquoi votre PME a besoin d'un outil de pilotage de trésorerie](https://almathe.net/ressources/outil-pilotage-tresorerie-pme.html)
 
 ## Ressources · Fiscalité au Congo
+- [Calcul de l'ITS au Congo : exemple chiffré pas à pas](https://almathe.net/ressources/calcul-its-congo-exemple.html)
 - [Retenues à la source au Congo : taux, opérations et obligations](https://almathe.net/ressources/retenue-source-congo.html)
 - [Acomptes d'IS au Congo : calcul, échéances et pénalités](https://almathe.net/ressources/acomptes-is-congo-calcul.html)
 - [Charges déductibles de l'IS au Congo : ce que vous pouvez (et ne pouvez pas) déduire](https://almathe.net/ressources/charges-deductibles-is-congo.html)
