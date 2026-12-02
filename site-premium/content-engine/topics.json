@@ -393,7 +393,8 @@
           "internalLinks": [
             "impot-traitements-salaires-its-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-02"
         },
         {
           "slug": "bulletin-paie-congo-modele",
