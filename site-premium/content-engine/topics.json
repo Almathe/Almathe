@@ -411,7 +411,8 @@
             "impot-traitements-salaires-its-congo.html",
             "cotisations-sociales-cnss-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-05"
         },
         {
           "slug": "avantages-nature-fiscalite-congo",
