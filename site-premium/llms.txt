@@ -22,6 +22,7 @@
 - [Pourquoi votre PME a besoin d'un outil de pilotage de trésorerie](https://almathe.net/ressources/outil-pilotage-tresorerie-pme.html)
 
 ## Ressources · Fiscalité au Congo
+- [TUS (Taxe Unique sur les Salaires) au Congo : calcul et déclaration](https://almathe.net/ressources/tus-taxe-unique-salaires-congo.html)
 - [Bulletin de paie au Congo : mentions obligatoires et modèle conforme](https://almathe.net/ressources/bulletin-paie-congo-modele.html)
 - [Cotisations sociales CNSS au Congo : taux, assiette et déclaration](https://almathe.net/ressources/cotisations-sociales-cnss-congo.html)
 - [Calcul de l'ITS au Congo : exemple chiffré pas à pas](https://almathe.net/ressources/calcul-its-congo-exemple.html)
