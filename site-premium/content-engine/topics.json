@@ -472,7 +472,8 @@
             "sfec-facture-electronique-congo.html",
             "report-sfec-facture-electronique-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-07"
         },
         {
           "slug": "sfec-sanctions-non-conformite-congo",
