@@ -22,6 +22,7 @@
 - [Pourquoi votre PME a besoin d'un outil de pilotage de trésorerie](https://almathe.net/ressources/outil-pilotage-tresorerie-pme.html)
 
 ## Ressources · Fiscalité au Congo
+- [SFEC : sanctions en cas de non-conformité (Congo)](https://almathe.net/ressources/sfec-sanctions-non-conformite-congo.html)
 - [SFEC Congo : comparatif des 4 solutions de certification (e-FACTURE, API, TFC, TCC)](https://almathe.net/ressources/sfec-solutions-certification-comparatif.html)
 - [TUS (Taxe Unique sur les Salaires) au Congo : calcul et déclaration](https://almathe.net/ressources/tus-taxe-unique-salaires-congo.html)
 - [Bulletin de paie au Congo : mentions obligatoires et modèle conforme](https://almathe.net/ressources/bulletin-paie-congo-modele.html)

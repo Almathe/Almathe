@@ -490,7 +490,8 @@
             "sfec-facture-electronique-congo.html",
             "report-sfec-facture-electronique-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-09"
         },
         {
           "slug": "sfec-integration-logiciel-comptable",
