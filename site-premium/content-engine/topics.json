@@ -532,7 +532,8 @@
             "creer-entreprise-congo-brazzaville-acpce.html",
             "statut-entreprenant-congo.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-11"
         },
         {
           "slug": "sa-congo-creation-guide",
