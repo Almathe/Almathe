@@ -567,7 +567,8 @@
             "creer-entreprise-congo-brazzaville-acpce.html",
             "fiscalite-entreprises-congo-2026.html"
           ],
-          "status": "pending"
+          "status": "published",
+          "publishedDate": "2026-12-12"
         },
         {
           "slug": "obligations-post-creation-entreprise-congo",

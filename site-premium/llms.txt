@@ -22,6 +22,7 @@
 - [Pourquoi votre PME a besoin d'un outil de pilotage de trésorerie](https://almathe.net/ressources/outil-pilotage-tresorerie-pme.html)
 
 ## Ressources · Fiscalité au Congo
+- [Succursale vs filiale au Congo : quelle structure choisir ?](https://almathe.net/ressources/succursale-filiale-congo-difference.html)
 - [Créer une SARL au Congo : statuts, capital, coûts et formalités](https://almathe.net/ressources/sarl-congo-creation-statuts.html)
 - [SFEC : sanctions en cas de non-conformité (Congo)](https://almathe.net/ressources/sfec-sanctions-non-conformite-congo.html)
 - [SFEC Congo : comparatif des 4 solutions de certification (e-FACTURE, API, TFC, TCC)](https://almathe.net/ressources/sfec-solutions-certification-comparatif.html)
